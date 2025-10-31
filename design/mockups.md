@@ -1,45 +1,37 @@
-# Project_Name_Here
+# Local Nature Explorers - Cache & Connect
 
 ## Our Group
-- 
-- 
-- 
--
+- Allen Shan
+- Derek Li
+- Ryan Main
+- Shafat Hasan
 
-- class section (8am, 11:10am or 12:20pm)
+- 2:20 pm class section
 - group name 
 
 ---
 ## Splash page
 
-Upload image to `/images/` and link it below:
-
-`![Group Photo](../images/splash-mockup.jpg)`
+![Group Photo](../images/splash-mockup.jpg)
 
 
 ---
 
 ## Non-authenticated view
 
-Upload image to `/images/` and link it below:
-
-`![Unauthenticated View](../images/non-authenticated.jpg)`
+![Unauthenticated View](../images/non-authenticated.jpg)
 
 ---
 
 ## Authenticated view
 
-Upload image to `/images/` and link it below:
-
-`![Authenticated View](../images/authenticated.jpg)`
+![Authenticated View](../images/authenticated.jpg)
 
 
 ---
 
 ## Add/Edit Form
 
-Upload image to `/images/` and link it below:
-
-`![Form View](../images/form-view.jpg)`
+![Form View](../images/form-view.jpg)
 
 ---
