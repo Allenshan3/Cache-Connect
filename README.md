@@ -31,13 +31,15 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 ## Repository Structure
 
 ```
-/src
-/app → Next.js App Router pages (frontend & API routes)
-/components → list components
-/models → Mongoose schemas / MongoDB models
-/public → Static assets (images etc.)
-/design → mockups.md 
-/status → WEEKLY_STATUS.md
+│── {project-name}
+│   └── src
+│       └── app - App Router pages & API routes
+│            └──   components → list components
+│            └──   models → Mongoose schemas / MongoDB models
+│── design - mockups.md 
+│── images - mockup images, etc.
+└── status - WEEKLY_STATUS.md
+
 ```
 
 ---
@@ -98,3 +100,4 @@ User
 
 ## Acknowledgements
 - kudos to ....
+
