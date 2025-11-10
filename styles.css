@@ -1,0 +1,55 @@
+/* Cache & Connect – Splash Page Styles */
+
+:root {
+  --green-900: #1f3a2d; /* deep forest */
+  --green-700: #2f5a42;
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.8);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --container: 1140px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: #000; /* behind hero image */
+}
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+
+/* Top Nav */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--green-900); border-bottom: 3px solid #0c1c14; }
+.nav__bar { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 600; font-size: 38px; letter-spacing: 0.5px; color: var(--text);
+  display: flex; align-items: center; height: 100%;
+}
+.brand__link { color: var(--text) !important; text-decoration: none !important; display: inline-flex; align-items: center; height: 100%; padding: 0 6px; cursor: pointer; }
+.brand__link:link, .brand__link:visited, .brand__link:hover, .brand__link:active { color: var(--text) !important; text-decoration: none !important; }
+.actions { display: flex; gap: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid transparent; }
+.btn--light { background: #ffffff15; color: var(--text); border-color: #ffffff25; backdrop-filter: blur(2px); }
+.btn--light:hover { background: #ffffff25; }
+.btn--outline { background: transparent; color: var(--text); border-color: #ffffff55; }
+.btn--outline:hover { background: #ffffff10; }
+
+/* Hero */
+.hero { position: relative; min-height: calc(100vh - 72px); display: grid; place-items: center; }
+.hero__bg { position: absolute; inset: 0; background: url('/images/Background.jpg') center/cover no-repeat; filter: none; }
+.hero__overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 25%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.05) 75%, rgba(0,0,0,0) 100%); }
+.hero__content { display: none; }
+
+/* Footer */
+.footer { background: #000; }
+.footer__inner { padding: 24px; color: #c7d1cc; text-align: center; font-size: 13px; }
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .nav__bar { height: 64px; }
+  .brand { font-size: 26px; }
+  .actions .btn { height: 34px; padding: 0 12px; }
+}

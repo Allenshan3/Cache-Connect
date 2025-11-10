@@ -1,8 +1,8 @@
 # Weekly Status Report
 
-**Project Name:**  
-**Group Name:**  
-**Project Manager:**  
+**Project Name: Cache and Connect**  
+**Group Name: Group 9**  
+**Project Manager: Shafat Hasan**  
 
 
 ---
@@ -17,16 +17,25 @@ Upload image to `/images/` and link it below:
 ## Progress Summary - **Week #1:**  Monday, Oct 27 -  Sunday, Nov 2
 
 ** What we completed this week:**  
-- 
--  
+- Set up the project repository on GitHub.
+- Created the initial project structure.
+- Set up the development environment.
+- Vision of what our project should look like
+- Sketched User flow
+- Defined initial features and functionalities.
 
 ** Issues / blockers encountered:**  
--  
--  
+- Map API limits/pricing and mobile performance.
+- Reliable geocache data sources; may start with user-generated pins.
+- Weather and trail conditions data feasibility
 
 ** Goals for next week:**  
--  
--  
+-  Explore API's
+-  Pick map library
+-  Map displays
+-  Running splash page
+-  Implement auth
+-  Work on features and functionality
 
 ---
 

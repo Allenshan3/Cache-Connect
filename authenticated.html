@@ -1,0 +1,289 @@
+<html>
+  <head>
+    <title>Cache & Connect</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <style>
+      body {
+        background: #f8f7f3;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        margin: 0;
+      }
+
+      .nav {
+        background: #1f3a2e;
+        color: #fff;
+        padding: 16px 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .brand__link {
+        color: #fff;
+        font-size: 1.8rem;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        text-decoration: none;
+      }
+
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .user-info {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #fff;
+        font-size: 0.95rem;
+      }
+
+      .user-info .user-dot {
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #9d6f6f;
+      }
+
+      .actions button {
+        background: none;
+        color: #fff;
+        border: 1px solid #fff;
+        border-radius: 6px;
+        padding: 6px 14px;
+        cursor: pointer;
+      }
+
+      h1 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 2.5rem;
+        margin: 32px 0 16px 64px;
+        color: #1f3a2e;
+      }
+
+      .filter-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        margin-bottom: 24px;
+      }
+
+      .filter-buttons button {
+        background: #dcdcdc;
+        border: none;
+        border-radius: 8px;
+        padding: 8px 20px;
+        font-size: 1rem;
+      }
+
+      .events-container {
+        display: flex;
+        gap: 32px;
+        padding: 0 64px 64px;
+        align-items: flex-start;
+      }
+
+      .event-list {
+        background: #f2e5d0;
+        border-radius: 16px;
+        padding: 24px;
+        width: 320px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        max-height: 600px;
+        overflow-y: auto;
+      }
+
+      .event-card {
+        background: #233a2f;
+        color: #fff;
+        border-radius: 8px;
+        padding: 16px;
+      }
+
+      .event-card h2 {
+        font-size: 1.1rem;
+        margin: 0 0 8px;
+      }
+
+      .event-card p {
+        font-size: 0.9rem;
+        margin: 0 0 12px;
+        color: #d6d6d6;
+      }
+
+      .event-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .user-label {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.85rem;
+        color: #d6d6d6;
+      }
+
+      .user-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+      }
+
+      .user1 {
+        background: #6b3a39;
+      }
+
+      .user2 {
+        background: #588f7d;
+      }
+
+      .user3 {
+        background: #9b7c4e;
+      }
+
+      .user4 {
+        background: #305646;
+      }
+
+      .action-icons {
+        display: flex;
+        gap: 10px;
+        font-size: 1rem;
+      }
+
+      .action-icons span {
+        cursor: pointer;
+      }
+
+      .join-btn,
+      .leave-btn {
+        background: #1f3a2e;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 4px 12px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+
+      .map {
+        flex: 1;
+        height: 600px;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .map iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
+      .add-event {
+        background: #1f3a2e;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 0;
+        font-size: 1.1rem;
+        margin-top: 12px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="nav">
+      <a href="../index.html" class="brand__link">Cache &amp; Connect</a>
+      <div class="actions">
+        <div class="user-info">
+          <span class="user-dot"></span>
+          Megan S.
+        </div>
+        <button>Log Out</button>
+      </div>
+    </header>
+
+    <h1>Events</h1>
+
+    <div class="filter-buttons">
+      <button>Meet-Ups</button>
+      <button>Geo-Caches</button>
+    </div>
+
+    <div class="events-container">
+      <div class="event-list">
+        <div class="event-card">
+          <h2>📍 Oconee Trail Meetup</h2>
+          <p>
+            Local meetup at trail head of North Oconee Trail. 1 hour loop from
+            5:00 to 6:00 on November 2nd.
+          </p>
+          <div class="event-footer">
+            <div class="user-label">
+              <span class="user-dot user1"></span>Megan S.
+            </div>
+            <div class="action-icons">
+              <span>✏️</span>
+              <span>❌</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <h2>📍 Pine Trail Run</h2>
+          <p>
+            Run at the pine trail. Meeting open for all ages who would like to
+            break a sweat.
+          </p>
+          <div class="event-footer">
+            <div class="user-label">
+              <span class="user-dot user2"></span>John R.
+            </div>
+            <button class="join-btn">Join</button>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <h2>📍 Claypit Trail Piknik</h2>
+          <p>
+            Free food offered at picnic near Claypit trail. Starts at Noon on
+            the 1st of November.
+          </p>
+          <div class="event-footer">
+            <div class="user-label">
+              <span class="user-dot user3"></span>Jacob S.
+            </div>
+            <button class="leave-btn">Leave</button>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <h2>📍 Geo Cache Expedition</h2>
+          <p>
+            Geo Cache expedition searching for geo caches hidden near Athens
+            trails.
+          </p>
+          <div class="event-footer">
+            <div class="user-label">
+              <span class="user-dot user4"></span>Lisa K.
+            </div>
+          </div>
+        </div>
+
+        <button class="add-event">Add Event</button>
+      </div>
+
+      <div class="map">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-83.417,33.92,-83.35,33.97&layer=mapnik"
+        ></iframe>
+      </div>
+    </div>
+  </body>
+</html>

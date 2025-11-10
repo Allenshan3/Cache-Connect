@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/TZzxOLln)
 # Project_Name_Here
 
 ##  Overview
@@ -30,13 +31,15 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 ## Repository Structure
 
 ```
-/src
-/app → Next.js App Router pages (frontend & API routes)
-/components → list components
-/models → Mongoose schemas / MongoDB models
-/public → Static assets (images etc.)
-/design → mockups.md 
-/status → WEEKLY_STATUS.md
+│── {project-name}
+│   └── src
+│       └── app - App Router pages & API routes
+│            └──   components → list components
+│            └──   models → Mongoose schemas / MongoDB models
+│── design - mockups.md 
+│── images - mockup images, etc.
+└── status - WEEKLY_STATUS.md
+
 ```
 
 ---
@@ -97,3 +100,4 @@ User
 
 ## Acknowledgements
 - kudos to ....
+
