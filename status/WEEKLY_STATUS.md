@@ -42,16 +42,20 @@ Upload image to `/images/` and link it below:
 ## Progress Summary - **Week #2:**  Monday, Nov 3 -  Sunday, Nov 9
 
 ** What we completed this week:**  
-- 
--  
+- Created the splash page
+- Got the theme and colors down
+- Implemented the authentication page
+- Implemented the get started page
+- Implemented the sign up page
 
 ** Issues / blockers encountered:**  
--  
--  
+-  Make sure its in the proper format for submission
+-  Keep everything responsive and quick
 
-** Goals for next week:**  
--  
--  
+** Goals for next week:** 
+-  Work on the functionaliity of the web pages 
+-  Make sure the pages are responsive
+-  Testing different cases
 
 ---
 
