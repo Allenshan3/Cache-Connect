@@ -1,0 +1,132 @@
+body {
+  background: #f8f7f3;
+  font-family: Inter, sans-serif;
+  margin: 0;
+}
+
+.nav {
+  background: #1f3a2e;
+  color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: #fff;
+  font-size: 2rem;
+  font-family: "Cormorant Garamond", serif;
+  text-decoration: none;
+}
+
+.actions a {
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  padding: 8px 16px;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 1rem;
+}
+
+h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3rem;
+  margin: 32px 0 16px 64px;
+  color: #2f6e41;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.filters button {
+  background: #dcdcdc;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  gap: 32px;
+  padding: 0 64px 64px;
+  align-items: flex-start;
+}
+
+.event {
+  background: #233a2f;
+  color: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  position: relative;
+}
+
+.event h2 {
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event p {
+  font-size: 1rem;
+  margin: 0 0 12px;
+  color: #d6d6d6;
+}
+
+.events {
+  background: #f2e5d0;
+  border-radius: 16px;
+  padding: 24px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  color: #d6d6d6;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.user1 { background: #6b3a39; }
+.user2 { background: #588f7d; }
+.user3 { background: #9b7c4e; }
+.user4 { background: #305646; }
+
+.edit {
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.map {
+  flex: 1;
+  height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
