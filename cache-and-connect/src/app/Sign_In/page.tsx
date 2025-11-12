@@ -8,7 +8,7 @@ export default function SignIn() {
             <div className="min-h-screen flex items-center justify-center bg-gray-100 -translate-y-15">
                 <div className="form_card">
                     <h1 className="form_title">Sign In</h1>
-                    <form className="flex flex-col space-y-4">
+                    <form className="form_self">
                         <p>
                             <label className="label">
                                 Username
@@ -25,6 +25,7 @@ export default function SignIn() {
                                 placeholder="*******" required />
                             </label>
                         </p>
+                        <button type="submit" className="form_btn ">Sign In</button>
                     </form>
                 </div>
             </div>
