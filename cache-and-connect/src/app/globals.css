@@ -1,0 +1,175 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap');
+
+.gilda-display-regular {
+  font-family: "Gilda Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Global CSS classes */
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --footer-bg: #000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cache & Connect – Splash Page Styles */
+
+:root {
+  --green-900: #1f3a2d; /* deep forest */
+  --green-700: #2f5a42;
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.8);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --container: 1140px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--background); /* behind hero image */ 
+}
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+
+/* Top Nav */
+.nav { position: sticky; top: 0; z-index: 10; background: var(--green-900); border-bottom: 3px solid #0c1c14; }
+.nav__bar { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand {
+  font-family: "Gilda Display", serif;
+  font-weight: 600; font-size: 38px; letter-spacing: 0.5px; color: var(--text);
+  display: flex; align-items: center; height: 100%;
+}
+.brand__link { color: var(--text) !important; text-decoration: none !important; display: inline-flex; align-items: center; height: 100%; padding: 0 6px; cursor: pointer; }
+.brand__link:link, .brand__link:visited, .brand__link:hover, .brand__link:active { color: var(--text) !important; text-decoration: none !important; }
+.actions { display: flex; gap: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid transparent; }
+.btn--light { background: #ffffff15; color: var(--text); border-color: #ffffff25; backdrop-filter: blur(2px); }
+.btn--light:hover { background: #ffffff25; }
+.btn--outline { background: transparent; color: var(--text); border-color: #ffffff55; }
+.btn--outline:hover { background: #ffffff10; }
+
+/* Hero */
+.hero { position: relative; min-height: calc(100vh - 72px); display: grid; place-items: center; }
+.hero__bg { position: absolute; inset: 0; background: url('../../public/images/Background.png') center/cover no-repeat; filter: none; }
+.hero__overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 25%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.05) 75%, rgba(0,0,0,0) 100%); }
+.hero__hcontent { display: none; }
+
+/* Form */
+.form_card {background-color: white; border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 
+  0 4px 6px -2px rgba(0,0,0,0.05); padding: 2rem; width: 100%; max-width: 28rem; }
+.form_title { font-size: 1.25rem; font-weight: 500; color: #000000; text-align: center; margin-bottom: 1rem; }
+.label {display: flex; flex-direction: column; font-size: medium; color: #000;}
+.input {color: gray; border: solid; border-color:#000; border-radius: 8px; border-width: 1px; background: white; padding-left: 0.5rem}
+
+/* Footer */
+.footer { background: var(--footer-bg); }
+.footer__inner { padding: 24px; color: #a0a0a0fb;; text-align: center; font-size: 13px; }
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .nav__bar { height: 64px; }
+  .brand { font-size: 26px; }
+  .actions .btn { height: 34px; padding: 0 12px; }
+}
+
+.title {  font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.5rem;margin: 32px 0 16px 64px;color: #1f3a2e; }
+
+.event-card {
+  background: #233a2f;
+  color: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  transition-property: transform;
+  transition-duration: 300ms;
+}
+
+.event-card:hover {
+  transform: translateY(-0.5rem); /* -translate-y-2 = -8px = -0.5rem */
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* shadow-2xl */
+}
+
+.event-card h2 {
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+
+.event-card p {
+  font-size: 0.9rem;
+  margin: 0 0 12px;
+  color: #d6d6d6;
+}
+
+.user-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #d6d6d6;
+}
+
+.user-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.events-container {
+  display: flex;
+  gap: 32px;
+  padding: 0 64px 64px;
+  align-items: flex-start;
+}
+
+.event-list {
+  background: #f2e5d0;
+  border-radius: 16px;
+  padding: 24px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.map {
+  flex: 1;
+  height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
