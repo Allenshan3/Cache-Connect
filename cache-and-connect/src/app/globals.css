@@ -1,3 +1,13 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap');
+
+.gilda-display-regular {
+  font-family: "Gilda Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Global CSS classes */
 @import "tailwindcss";
 
 :root {
@@ -52,7 +62,7 @@ body {
 .nav { position: sticky; top: 0; z-index: 10; background: var(--green-900); border-bottom: 3px solid #0c1c14; }
 .nav__bar { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .brand {
-  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-family: "Gilda Display", serif;
   font-weight: 600; font-size: 38px; letter-spacing: 0.5px; color: var(--text);
   display: flex; align-items: center; height: 100%;
 }
@@ -67,9 +77,16 @@ body {
 
 /* Hero */
 .hero { position: relative; min-height: calc(100vh - 72px); display: grid; place-items: center; }
-.hero__bg { position: absolute; inset: 0; background: url('../../public/images/Background.jpg') center/cover no-repeat; filter: none; }
+.hero__bg { position: absolute; inset: 0; background: url('../../public/images/Background.png') center/cover no-repeat; filter: none; }
 .hero__overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 25%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.05) 75%, rgba(0,0,0,0) 100%); }
-.hero__content { display: none; }
+.hero__hcontent { display: none; }
+
+/* Form */
+.form_card {background-color: white; border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 
+  0 4px 6px -2px rgba(0,0,0,0.05); padding: 2rem; width: 100%; max-width: 28rem; }
+.form_title { font-size: 1.25rem; font-weight: 500; color: #000000; text-align: center; margin-bottom: 1rem; }
+.label {display: flex; flex-direction: column; font-size: medium; color: #000;}
+.input {color: gray; border: solid; border-color:#000; border-radius: 8px; border-width: 1px; background: white; padding-left: 0.5rem}
 
 /* Footer */
 .footer { background: var(--footer-bg); }
