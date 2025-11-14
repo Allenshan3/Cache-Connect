@@ -3,11 +3,12 @@ import Footer from "../components/Footer";
 import Link from 'next/link';
 import { posts } from '../data/posts';
 
+const authenticated = true;
 
 export default function UnauthenticatedPage(){
     return (
     <main>
-        <Header button1Link="/Sign_Up" button1Title="Sign Up" 
+        <Header button1Link="/Sign_Up" button1Title="Sign Up"
             button2Link="/Sign_In" button2Title="Sign In"></Header>
         
         <h1 className="title">Events</h1>
@@ -15,11 +16,12 @@ export default function UnauthenticatedPage(){
         <div className="events-container">
             <div className="event-list">
                 {posts.map((post) => (
-                <Link
+                /* <Link
                     key={post.id}
                     href={`/posts/${post.id}`} 
                     className="event-card"
-                >
+                > */
+                <div className="event-card">
                     <h2>
                     {post.title}
                     </h2>
@@ -29,8 +31,16 @@ export default function UnauthenticatedPage(){
                     <div className="user-label">
                         User
                     </div>
-                </Link>
+                    
+                </div>
                 ))}
+                {(authenticated) ? <Link 
+                    href={'/add-event'}
+                    className="event-card"
+                >
+                    Add Event
+                </Link> : null}
+
             </div>
             <div className="map">
                 <iframe
