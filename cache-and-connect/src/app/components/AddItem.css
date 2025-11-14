@@ -1,0 +1,48 @@
+.form-box {
+  background: white;
+  padding: 30px;
+  width: 480px;
+  border-radius: 6px;
+  margin: 30px auto;
+}
+
+.form-box h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.form-box label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: black;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  background: #d3d3d3;
+  border: none;
+  padding: 8px;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.form-box textarea {
+  height: 100px;
+}
+
+.form-box button {
+  background: #d3d3d3;
+  color: black;
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
