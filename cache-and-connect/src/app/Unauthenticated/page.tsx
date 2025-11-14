@@ -21,15 +21,21 @@ export default function UnauthenticatedPage(){
                     href={`/posts/${post.id}`} 
                     className="event-card"
                 > */
-                <div className="event-card">
+                <div 
+                    className="event-card"
+                    key={post.id}
+                >
                     <h2>
                     {post.title}
                     </h2>
                     <p>
                     {post.content}
                     </p>
-                    <div className="user-label">
-                        User
+                    <div className="user-row">
+                        <div className="user">
+                            User  
+                        </div>
+                        {(authenticated) ? <button className="button">Join</button> : null} 
                     </div>
                     
                 </div>

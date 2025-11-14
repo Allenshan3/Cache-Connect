@@ -134,18 +134,10 @@ body {
   color: #d6d6d6;
 }
 
-.user-label {
+.user-row {
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 6px;
-  font-size: 0.85rem;
-  color: #d6d6d6;
-}
-
-.user-dot {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
 }
 
 .events-container {
@@ -153,18 +145,19 @@ body {
   gap: 32px;
   padding: 0 64px 64px;
   align-items: flex-start;
+  
 }
 
 .event-list {
   background: #f2e5d0;
   border-radius: 16px;
   padding: 24px;
-  width: 320px;
+  width: 400px;
   display: flex;
   flex-direction: column;
   gap: 16px;
   max-height: 600px;
-  overflow-y: auto;
+  min-height: 0;
 }
 
 .map {
@@ -180,3 +173,22 @@ body {
   border: none;
 }
 
+@media (max-height: 700px) {
+  .events-container {
+    flex-direction: column;     
+    padding: 16px;              
+    gap: 24px;                  
+  }
+
+  .event-list {
+    width: 100%;
+    flex-direction: row;
+    max-height: 600px;
+    min-height: 0; 
+  }
+
+  .map {
+    flex: 1;
+    width: 100%;                   
+  }
+}
