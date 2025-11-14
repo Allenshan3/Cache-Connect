@@ -28,7 +28,7 @@ export default function SignIn() {
                         </p>
                         <button type="submit" className="form_btn ">Sign In</button>
                     </form>
-                    <p className="light_paragraph"> Don't have an account? <Link href="/Sign_Up" className="link_paragraph">Sign Up!</Link></p>
+                    <p className="light_paragraph"> Don&apos;t have an account? <Link href="/Sign_Up" className="link_paragraph">Sign Up!</Link></p>
                 </div>
             </div>
             <Footer></Footer>

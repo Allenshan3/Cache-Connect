@@ -5,11 +5,11 @@ import { useEffect } from "react";
 export default function MapResize() {
   const map = useMap();
 
-  useEffect(() => {
-    setTimeout(() => {
-      map.invalidateSize();
-    }, 100); // allow layout to settle
-  }, []);
+useEffect(() => {
+  setTimeout(() => {
+    map.invalidateSize();
+  }, 100);
+}, [map]);
 
   return null;
 }

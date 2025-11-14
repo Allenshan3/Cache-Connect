@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, ChangeEvent, FormEvent } from "react";
 import { posts } from "../data/posts";
 import "./AddItem.css";
 
@@ -17,7 +17,7 @@ export default function AddItem() {
     y: ""
   });
 
-  const change = (e: any) => {
+  const change = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setData((prevData) => ({
       ...prevData,
@@ -25,11 +25,10 @@ export default function AddItem() {
     }));
   };
 
-  const submit = (e: any) => {
+  const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    console.log("Form submitted:", data);
-    data.id = (posts.length + 1).toString();
-    posts.push(data);
+    const newPost = { ...data, id: (posts.length + 1).toString() };
+    posts.push(newPost);
     
     setData({
       id: "",
