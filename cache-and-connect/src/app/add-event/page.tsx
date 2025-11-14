@@ -6,10 +6,10 @@ export default function AddEventPage() {
   return (
     <main>
       <Header
-        button1Link="/"
-        button1Title="Home"
-        button2Link="/Sign_In"
-        button2Title="Sign In"
+        button1Link=""
+        button1Title=""
+        button2Link="/"
+        button2Title="Home"
       />
       <AddItem />
       <Footer />

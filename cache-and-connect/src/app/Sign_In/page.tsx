@@ -1,5 +1,6 @@
 import Header from "../components/Header"
 import Footer from "../components/Footer"
+import Link from "next/link"
 
 export default function SignIn() {
     return (
@@ -27,6 +28,7 @@ export default function SignIn() {
                         </p>
                         <button type="submit" className="form_btn ">Sign In</button>
                     </form>
+                    <p className="light_paragraph"> Don't have an account? <Link href="/Sign_Up" className="link_paragraph">Sign Up!</Link></p>
                 </div>
             </div>
             <Footer></Footer>

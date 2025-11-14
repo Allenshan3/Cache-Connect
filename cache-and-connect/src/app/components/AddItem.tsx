@@ -1,14 +1,20 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { posts } from "../data/posts";
 import "./AddItem.css";
 
 export default function AddItem() {
+  const router = useRouter();
+
   const [data, setData] = useState({
+    id: "",
     title: "",
     date: "",
-    location: "",
     description: "",
+    x: "",
+    y: ""
   });
 
   const change = (e: any) => {
@@ -22,13 +28,18 @@ export default function AddItem() {
   const submit = (e: any) => {
     e.preventDefault();
     console.log("Form submitted:", data);
+    data.id = (posts.length + 1).toString();
+    posts.push(data);
     
     setData({
+      id: "",
       title: "",
       date: "",
-      location: "",
       description: "",
+      x: "",
+      y: "",
     });
+    router.push(`/Unauthenticated`);
   };
 
   return (
@@ -51,11 +62,19 @@ export default function AddItem() {
           onChange={change}
         />
 
-        <label>Location:</label>
+        <label>X-Coordinate:</label>
         <input
           type="text"
-          name="location"
-          value={data.location}
+          name="x"
+          value={data.x}
+          onChange={change}
+        />
+
+        <label>Y-Coordinate:</label>
+        <input
+          type="text"
+          name="y"
+          value={data.y}
           onChange={change}
         />
 
@@ -67,7 +86,7 @@ export default function AddItem() {
         />
 
         <div className="buttons">
-          <button type="button" onClick={() => setData({ title: "", date: "", location: "", description: "" })}>
+          <button type="button" onClick={() => setData({id: "", title: "", date: "", description: "", x: "", y: ""})}>
             Cancel
           </button>
           <button type="submit">

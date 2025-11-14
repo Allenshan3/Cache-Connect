@@ -85,6 +85,8 @@ body {
 .hero__bg { position: absolute; inset: 0; background: url('../../public/images/Background.png') center/cover no-repeat; filter: none; }
 .hero__overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.45) 25%, rgba(0,0,0,0.25) 50%, rgba(0,0,0,0.05) 75%, rgba(0,0,0,0) 100%); }
 .hero__hcontent { display: none; }
+.splash_btn {justify-content: center; color:white; border: 1px, solid; margin: 10px auto; border-radius: 8px; border-width: 1px; border-color:white; font-family: "Gilda Display, serif"; padding: 5px;}
+.splash_btn:hover {background: rgb(117, 117, 117);}
 
 /* Forms */
 .form_card {background-color: white; border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 
@@ -145,7 +147,6 @@ body {
   gap: 32px;
   padding: 0 64px 64px;
   align-items: flex-start;
-  
 }
 
 .event-list {
@@ -158,11 +159,13 @@ body {
   gap: 16px;
   max-height: 600px;
   min-height: 0;
+  overflow: auto;
 }
 
 .map {
   flex: 1;
   height: 600px;
+  width: 100%;
   border-radius: 12px;
   overflow: hidden;
 }

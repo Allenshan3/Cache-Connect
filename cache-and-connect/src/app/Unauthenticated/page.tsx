@@ -1,9 +1,14 @@
+'use client'
+
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Link from 'next/link';
 import { posts } from '../data/posts';
+import dynamic from "next/dynamic"
 
-const authenticated = true;
+const Map = dynamic(() => import("../components/Map"), { ssr:false })
+
+const authenticated = true; 
 
 export default function UnauthenticatedPage(){
     return (
@@ -14,49 +19,41 @@ export default function UnauthenticatedPage(){
         <h1 className="title">Events</h1>
 
         <div className="events-container">
-            <div className="event-list">
-                {posts.map((post) => (
-                /* <Link
-                    key={post.id}
-                    href={`/posts/${post.id}`} 
-                    className="event-card"
-                > */
-                <div 
-                    className="event-card"
-                    key={post.id}
-                >
-                    <h2>
-                    {post.title}
-                    </h2>
-                    <p>
-                    {post.content}
-                    </p>
-                    <div className="user-row">
-                        <div className="user">
-                            User  
+            <div className="flex flex-col gap-8">
+                <div className="event-list">
+                    {posts.map((post) => (
+                    /* <Link
+                        key={post.id}
+                        href={`/posts/${post.id}`} 
+                        className="event-card"
+                    > */
+                    <div 
+                        className="event-card"
+                        key={post.id}
+                    >
+                        <div className="flex justify-between">
+                            <h2>{post.title}</h2>
+                            <p>{post.date}</p>
                         </div>
-                        {(authenticated) ? <button className="button">Join</button> : null} 
+                        <p>
+                        {post.description}
+                        </p>
+                        <div className="user-row">
+                            <div className="user">
+                                User  
+                            </div>
+                            {(authenticated) ? <button className="button">Join</button> : null} 
+                        </div>
+                        
                     </div>
-                    
+                    ))}
                 </div>
-                ))}
-                {(authenticated) ? <Link 
-                    href={'/add-event'}
-                    className="event-card"
-                >
-                    Add Event
-                </Link> : null}
-
+                {(authenticated) ? <Link href={'/add-event'} className="event-card">Add Event</Link> : null}
             </div>
             <div className="map">
-                <iframe
-                    src="https://www.openstreetmap.org/export/embed.html?bbox=-83.417,33.92,-83.35,33.97&layer=mapnik"
-                ></iframe>
+                <Map></Map>
             </div>
         </div>
-        
-        
-
 
         <Footer></Footer>
     </main>
