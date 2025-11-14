@@ -180,12 +180,3 @@ body {
   border: none;
 }
 
-.button.add-event-link {
-  background: #1f3a2e;
-  color: #fff;
-  border: none;
-  border-radius: 6px;
-  padding: 6px 12px;
-  font-size: 1rem;
-  cursor: pointer;
-}
