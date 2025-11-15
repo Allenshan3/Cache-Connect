@@ -8,7 +8,7 @@ import dynamic from "next/dynamic"
 
 const Map = dynamic(() => import("../components/Map"), { ssr:false })
 
-const authenticated = true; 
+const authenticated = false; 
 
 export default function UnauthenticatedPage(){
     return (

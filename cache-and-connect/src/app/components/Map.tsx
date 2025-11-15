@@ -7,7 +7,7 @@ import { posts } from "../data/posts"
 import markerIcon from 'leaflet/dist/images/marker-icon.png'
 
 const defaultIcon = L.icon({
-  iconUrl: markerIcon,
+  iconUrl: "/marker-icon.png",
   iconSize: [25, 41],
   iconAnchor: [0, 0],
   popupAnchor: [12, 0]
