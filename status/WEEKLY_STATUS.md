@@ -93,7 +93,6 @@ Helped convert files to react components
 Shafat Hasan - 
 Created the splash page
 Worked on making the map update events such as pin placement and deletion
-Helped connect the map to event planner so it coorelates changes
 
 ---
 
