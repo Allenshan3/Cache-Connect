@@ -8,7 +8,7 @@ import markerIcon from 'leaflet/dist/images/marker-icon.png'
 
 const defaultIcon = L.icon({
   iconUrl: markerIcon,
-  iconSize: [35, 35],
+  iconSize: [25, 41],
   iconAnchor: [0, 0],
   popupAnchor: [12, 0]
 });

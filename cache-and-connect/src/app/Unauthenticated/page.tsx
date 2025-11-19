@@ -13,8 +13,9 @@ const authenticated = true;
 export default function UnauthenticatedPage(){
     return (
     <main>
-        <Header button1Link="/Sign_Up" button1Title="Sign Up"
-            button2Link="/Sign_In" button2Title="Sign In"></Header>
+        {authenticated ? <Header button1Link="" button1Title=""
+        button2Link="/Sign_Out" button2Title="Sign Out"></Header> : <Header button1Link="/Sign_Up" button1Title="Sign Up"
+        button2Link="/Sign_In" button2Title="Sign In"></Header>} 
         
         <h1 className="title">Events</h1>
 
