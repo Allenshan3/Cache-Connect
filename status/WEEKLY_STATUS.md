@@ -62,16 +62,37 @@ Upload image to `/images/` and link it below:
 ## Progress Summary - **Week #3:**  Monday, Nov 10 -  Sunday, Nov 16
 
 ** What we completed this week:**  
-- 
--  
+- Finished up main components for the website
+- Finished up the front end components
+- Added the map to function as intended with event placements
 
 ** Issues / blockers encountered:**  
--  
+- Had trouble making the pin add the event and locatiion to the map
 -  
 
 ** Goals for next week:**  
--  
--  
+- Fully finish and polish the website 
+- Work on the backend
+- Improve the user experience
+
+Contributions:
+Allen Shan - 
+Worked on the Unauthenticated page
+Added add/edit components for events
+
+
+Derek Li - 
+Helped finish and polish the unauthenticated page
+Helped convert files to react components
+
+Ryan Main - 
+Worked on Sign in and Sign up pages\
+Created forms
+Helped convert files to react components
+
+Shafat Hasan - 
+Created the splash page
+Worked on making the map update events such as pin placement and deletion
 
 ---
 

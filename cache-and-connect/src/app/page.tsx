@@ -2,8 +2,10 @@ import Header from "./components/Header"
 import Footer from "./components/Footer"
 import Link from "next/link"
 import Image from "next/image"
+import connectMongoDB from "../../config/mongodb"
 
 export default function Home() {
+  connectMongoDB();
   return (
     <div>
       <Header button1Link="/Sign_Up" button1Title="Sign Up" 

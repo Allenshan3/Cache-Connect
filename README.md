@@ -31,7 +31,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 ## Repository Structure
 
 ```
-│── {project-name}
+│── cache-and-connect
 │   └── src
 │       └── app - App Router pages & API routes
 │            └──   components → list components
@@ -59,6 +59,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 ## Run the development server
 
 ```
+cd ./cache-and-connect/
 npm run dev
 ```
 
@@ -77,13 +78,19 @@ The project should now be running at:
 | ...         | ...                  | ... 
 | ...         | ...                  | ...                    |
 
-## Database Models (example)
+## Database Models
+Item
+| Field      | Type   | Description     |
+| --------   | ------ | --------------- |
+| title      | String | Title of event  |
+| date       | String | Date of event   |
+| description| String | Description     |
+| x          | String | x coordinate    |
+| y          | String | y coordinate    |
 User
 | Field    | Type   | Description     |
 | -------- | ------ | --------------- |
-| name     | String | Full name       |
 | email    | String | Unique email    |
-| role     | String | admin/user/etc. |
 | password | String | Hashed password |
 
 ## Client Routes (example)
@@ -100,4 +107,10 @@ User
 
 ## Acknowledgements
 - kudos to ....
+
+## Run these commands in terminal
+- install mongodb mongoose
+- npm install react@rc react-dom@rc leaflet
+- npm install react-leaflet@next
+- npm install -D @types/leaflet
 
