@@ -13,9 +13,12 @@
     "mongodb": "^7.0.0",
     "mongoose": "^8.20.0",
     "next": "16.0.1",
+    "next-auth": "^5.0.0-beta.25",
     "react": "^19.0.0-rc.1",
     "react-dom": "^19.0.0-rc.1",
-    "react-leaflet": "^5.0.0-rc.2"
+    "react-leaflet": "^5.0.0-rc.2", 
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^3.0.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
