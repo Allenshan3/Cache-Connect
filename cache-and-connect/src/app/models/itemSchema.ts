@@ -1,7 +1,9 @@
+"use server";
+
 import mongoose, { Schema, Model } from "mongoose";
 
 export type ItemType = {
-    id: string;
+    /* id: string; */
     title: string;
     date: string;
     description: string;
@@ -13,7 +15,7 @@ export type ItemDoc = mongoose.HydratedDocument<ItemType>;
 
 const itemSchema = new Schema<ItemType>(
   {
-    id: { type: String, required: true },
+    /* id: { type: String, required: true }, */
     title: { type: String, required: true },
     date: {type: String, required: true},
     description: {type: String, required: true},
