@@ -3,15 +3,24 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Link from 'next/link';
-import { posts } from '../data/posts';
 import dynamic from "next/dynamic"
+import { useEffect, useState } from "react";
 
 const Map = dynamic(() => import("../components/Map"), { ssr:false })
 
-const authenticated = true; 
+const authenticated = false; 
 
 export default function UnauthenticatedPage(){
+    const [items, setItems] = useState<any[]>([]);
+
+    useEffect(() => {
+    fetch("/api/items")
+        .then(res => res.json())
+        .then(data => setItems(data));
+    }, []);
+
     return (
+
     <main>
         {authenticated ? <Header button1Link="" button1Title=""
         button2Link="/Sign_Out" button2Title="Sign Out"></Header> : <Header button1Link="/Sign_Up" button1Title="Sign Up"
@@ -22,7 +31,7 @@ export default function UnauthenticatedPage(){
         <div className="events-container">
             <div className="flex flex-col gap-8">
                 <div className="event-list">
-                    {posts.map((post) => (
+                    {items.map((item) => (
                     /* <Link
                         key={post.id}
                         href={`/posts/${post.id}`} 
@@ -30,14 +39,14 @@ export default function UnauthenticatedPage(){
                     > */
                     <div 
                         className="event-card"
-                        key={post.id}
-                    >
+                        key={item._id}
+                    >   
                         <div className="flex justify-between">
-                            <h2>{post.title}</h2>
-                            <p>{post.date}</p>
+                            <h2>{item.title}</h2>
+                            <p>{item.date}</p>
                         </div>
                         <p>
-                        {post.description}
+                        {item.description}
                         </p>
                         <div className="user-row">
                             <div className="user">
@@ -47,7 +56,7 @@ export default function UnauthenticatedPage(){
                         </div>
                         
                     </div>
-                    ))}
+                    ))}     
                 </div>
                 {(authenticated) ? <Link href={'/add-event'} className="event-card">Add Event</Link> : null}
             </div>
