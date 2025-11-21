@@ -2,7 +2,7 @@ import { authConfig } from "./auth.config";
 import NextAuth from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
 import bcrypt from "bcryptjs";
-import User from "./src/app/models/userSchema";
+import User, {IUser} from "./src/app/models/userSchema";
 import connectMongoDB from "./config/mongodb";
 
 
@@ -28,11 +28,12 @@ export const {
 
         try {
           await connectMongoDB(); 
-          const user = await User.findOne({ email: credentials.email }).lean();
+          // const user = await User.findOne({ email: credentials.email }).lean();
+          const user = await User.findOne({ email: credentials.email }) as IUser | null;
 
           if (user) {
             const isMatch = await bcrypt.compare(
-              user.password,
+              password as string,
               user.password
             );
 

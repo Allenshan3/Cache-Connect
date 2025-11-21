@@ -35,6 +35,8 @@ const response = await fetch(`/api/signup`, {
       if (response.status === 201) {
         router.push("/");
       } else {
+        // const error = await response.text();
+        // console.log(`Signup failed: Error:${error}`);
         console.log(`Failed to register: ${response.statusText}`);
       }
     } catch (e: any) {
