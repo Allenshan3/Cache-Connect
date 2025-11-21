@@ -18,9 +18,8 @@ const LoginForm = () => {
       if (response?.error) {
         const message = response.error.message || "An error occurred";
         setError(message);
-      } else {
-        router.push("/");
-        router.refresh();
+      } else if (response?.success) {
+        window.location.href = "/authenticated";
       }
     } catch (e: any) {
       console.error(e);
@@ -32,7 +31,7 @@ const LoginForm = () => {
     <div className='ShowItemList'>
     <div className="grid mt-8 justify-items-center"> 
       <div className="shadow-lg p-5 rounded-lg border-t-4 bg-white border-red-700">
-       <h1 className="text-xl text-slate-600 font-bold my-4">Login</h1>
+      <h1 className="text-xl text-slate-600 font-bold my-4">Sign In</h1>
       {error && <div className="text-lg text-red-500">{error}</div>}
       <form
   onSubmit={onSubmit}
@@ -72,13 +71,13 @@ const LoginForm = () => {
     type="submit"
     className="bg-red-700 text-white rounded px-4 py-2 mt-2 hover:bg-red-800 transition"
   >
-    Login
+    Sign In
   </button>
 </form>
 
       <p className="my-3 text-center">
-        Don't you have an account?
-        <Link href="/signup" className="mx-2 underline">Signup</Link>
+        Don't have an account?
+        <Link href="/Sign_Up" className="mx-2 underline">Sign Up</Link>
       </p>
     </div>
     </div>

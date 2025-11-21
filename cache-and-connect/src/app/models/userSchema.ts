@@ -1,15 +1,24 @@
-import mongoose, { Document, Schema, Model } from "mongoose";
+// import {Mode} from "fs";
+// import mongoose, {Document, Schema, Model} from "mongoose";
+import mongoose, { Schema, Model, Document } from "mongoose";
 
 export interface IUser extends Document {
   username: string;
   password: string;
-  email: string
+  email: string;
 }
 
 const userSchema = new Schema<IUser>({
   username: { type: String, required: true },
   password: { type: String, required: true },
-  email: { type: String, required: true, unique: true }
+  email: { type: String, required: true, unique: true },
 });
-const User: Model<IUser> = mongoose.models.User || mongoose.model<IUser>("User", userSchema);
+
+let User: Model<IUser>;
+if (mongoose.models && mongoose.models.User) {
+  User = mongoose.models.User;
+} else {
+  User = mongoose.model<IUser>("User", userSchema);
+}
+
 export default User;

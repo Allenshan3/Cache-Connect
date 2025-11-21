@@ -15,6 +15,8 @@ export const POST = async (request: Request) => {
     password: hashedPassword,
     email
   }
+
+  console.log('User model:', User);
   try {
     await User.create(newUser);
   } catch (e: any) {

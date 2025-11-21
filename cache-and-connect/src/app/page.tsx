@@ -1,4 +1,4 @@
-import Header from "./components/Header"
+import HeaderClient from "./components/Header"
 import Footer from "./components/Footer"
 import Link from "next/link"
 import Image from "next/image"
@@ -8,8 +8,8 @@ export default function Home() {
   connectMongoDB();
   return (
     <div>
-      <Header button1Link="/Sign_Up" button1Title="Sign Up" 
-        button2Link="/Sign_In" button2Title="Sign In"></Header>
+      <HeaderClient button1Link="/Sign_Up" button1Title="Sign Up" 
+        button2Link="/Sign_In" button2Title="Sign In" />
       <main className="hero" aria-label="Splash hero">
         <div className="flex justify-left h-screen w-full">
           <div className="flex flex-col justify-center h-screen pl-24 -mt-6">

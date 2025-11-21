@@ -1,6 +1,6 @@
 'use client'
 
-import Header from "../components/Header";
+import HeaderClient from "../components/Header";
 import Footer from "../components/Footer";
 import Link from 'next/link';
 import dynamic from "next/dynamic"
@@ -22,9 +22,11 @@ export default function UnauthenticatedPage(){
     return (
 
     <main>
-        {authenticated ? <Header button1Link="" button1Title=""
-        button2Link="/Sign_Out" button2Title="Sign Out"></Header> : <Header button1Link="/Sign_Up" button1Title="Sign Up"
-        button2Link="/Sign_In" button2Title="Sign In"></Header>} 
+                {authenticated ? (
+                    <HeaderClient button1Link="" button1Title="" button2Link="/Sign_Out" button2Title="Sign Out" />
+                ) : (
+                    <HeaderClient button1Link="/Sign_Up" button1Title="Sign Up" button2Link="/Sign_In" button2Title="Sign In" />
+                )}
         
         <h1 className="title">Events</h1>
 
