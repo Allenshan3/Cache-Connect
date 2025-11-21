@@ -29,7 +29,7 @@ export default function UnauthenticatedPage(){
         <h1 className="title">Events</h1>
 
         <div className="events-container">
-            <div className="flex flex-col gap-8">
+            <div className="flex flex-col gap-8 mt-4">
                 <div className="event-list">
                     {items.map((item) => (
                     /* <Link

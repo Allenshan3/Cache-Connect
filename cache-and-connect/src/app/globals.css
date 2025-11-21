@@ -98,6 +98,10 @@ body {
 .label {display: flex; flex-direction: column; font-size: medium; color: #000;}
 .input {color: gray; border: solid; border-color:#000; border-radius: 8px; border-width: 1px; background: white; padding-left: 0.5rem}
 
+/* Geocache button */
+.geo_btn {margin: 0 auto; display: block; width: 50%; border: solid; border-color: black; border-width: 1px; border-radius: 8px; opacity: .90; background-color: var(--green-700); color:#ffffff;}
+.geo_btn:hover {opacity: 1; background-color: var(--green-700); color: var(--text); color:white}
+
 /* Footer */
 .footer { background: var(--footer-bg); }
 .footer__inner { padding: 24px; color: #a0a0a0fb;; text-align: center; font-size: 13px; }
@@ -109,7 +113,7 @@ body {
   .actions .btn { height: 34px; padding: 0 12px; }
 }
 
-.title {  font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.5rem;margin: 32px 0 16px 64px;color: #1f3a2e; }
+.title {  font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.5rem;margin: 8px 0 4px 64px;color: #1f3a2e; }
 
 .event-card {
   background: #233a2f;
@@ -163,7 +167,6 @@ body {
 }
 
 .map {
-  flex: 1;
   height: 600px;
   width: 100%;
   border-radius: 12px;
