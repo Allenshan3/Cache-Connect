@@ -22,3 +22,37 @@ export async function GET(_request: Request, { params }: RouteParams) {
 
  return NextResponse.json({ item }, { status: 200 });
 }
+
+export async function PUT(request: NextRequest, { params }: RouteParams) {
+ const { id } = await params;
+ const { owner, title, description, url } = await request.json();
+
+
+ await connectMongoDB();
+ await Item.findByIdAndUpdate(id, { owner, title, description, url });
+
+
+ return NextResponse.json({ message: "Item updated" }, { status: 200 });
+}
+
+
+export async function DELETE(_request: NextRequest, { params }: RouteParams) {
+ const { id } = await params;
+
+
+ if (!mongoose.Types.ObjectId.isValid(id)) {
+   return NextResponse.json({ message: "Invalid ID format" }, { status: 400 });
+ }
+
+
+ await connectMongoDB();
+ const deletedItem = await Item.findByIdAndDelete(id);
+
+
+ if (!deletedItem) {
+   return NextResponse.json({ message: "Item not found" }, { status: 404 });
+ }
+
+
+ return NextResponse.json({ message: "Item deleted" }, { status: 200 });
+}

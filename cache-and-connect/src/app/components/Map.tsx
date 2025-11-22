@@ -1,12 +1,11 @@
 'use client'
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import MapResize from './MapResize'
 import L from 'leaflet'
 import "leaflet/dist/leaflet.css"
 import { posts } from "../data/posts"
 import { geoCaches } from '../data/geo-caches'
-
 
 const defaultIcon = L.icon({
   iconUrl: "/images/marker-icon.png",
@@ -22,12 +21,21 @@ const geoCacheIcon = L.icon({
   popupAnchor: [12, 0]
 });
 
+
 export default function Map() {
-    const itemsList = posts.map((post) => (
-        <Marker key={post.id} position={[+post.x, +post.y]} icon={defaultIcon}>
+    const [items, setItems] = useState<any[]>([]);
+
+    useEffect(() => {
+    fetch("/api/items")
+        .then(res => res.json())
+        .then(data => setItems(data));
+    }, []);
+
+    const itemsList = items.map((item) => (
+        <Marker key={item._id} position={[+item.x, +item.y]} icon={defaultIcon}>
             <Popup className="flex flex-col items-center">
-                <h3>{post.title}</h3>
-                <p>x: {post.x}, y: {post.y}</p>
+                <h3>{item.title}</h3>
+                <p>x: {item.x}, y: {item.y}</p>
             </Popup>
         </Marker>
     ));

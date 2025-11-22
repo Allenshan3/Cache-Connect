@@ -8,9 +8,10 @@ export const dynamic = "force-dynamic";
 
 
 export async function POST(request: NextRequest) {
- const { title, date, description, x, y } = await request.json();
+ const { title, date, description, x, y, username } = await request.json();
  await connectMongoDB();
- const created = await Item.create({ title, date, description, x, y});
+ const created = await Item.create({ title, date, description, x, y, username});
+ 
 
 
    return NextResponse.json(
@@ -29,4 +30,6 @@ export async function GET() {
      },
    });
 }
+
+
 

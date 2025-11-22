@@ -50,7 +50,7 @@ export default function UnauthenticatedPage(){
                         </p>
                         <div className="user-row">
                             <div className="user">
-                                User  
+                                {item.username}
                             </div>
                             {(authenticated) ? <button className="button">Join</button> : null} 
                         </div>

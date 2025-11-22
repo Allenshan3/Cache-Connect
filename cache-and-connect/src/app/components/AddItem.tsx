@@ -25,20 +25,46 @@ export default function AddItem() {
     }));
   };
 
-  const submit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const newPost = { ...data, id: (posts.length + 1).toString() };
-    posts.push(newPost);
-    
-    setData({
-      id: "",
-      title: "",
-      date: "",
-      description: "",
-      x: "",
-      y: "",
+  const submit = async (e: FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+
+  // Prepare the data to be sent
+  const formData = {
+    title: data.title,
+    date: data.date,
+    description: data.description,
+    x: data.x,
+    y: data.y,
+    username: "placeholder"
+  };
+
+  try {
+    const response = await fetch('../api/items', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(formData),
     });
-    router.push(`/Unauthenticated`);
+
+    if (response.ok) {
+      const result = await response.json();
+      console.log('Event saved with ID:', result.id);
+      setData({
+        id: '',
+        title: '',
+        date: '',
+        description: '',
+        x: '',
+        y: '',
+      });
+      router.push(`/Unauthenticated`);
+    } else {
+      console.error('Failed to submit event');
+    }
+  } catch (error) {
+    console.error('Error:', error);
+  }
   };
 
   return (
