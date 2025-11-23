@@ -20,7 +20,15 @@ export default function Header({button1Title, button1Link, button2Title, button2
     button2Link === "/Sign_Out" ? (
       <button
         className="btn btn--outline"
-        onClick={() => signOut({ callbackUrl: "/" })}
+          onClick={async () => {
+            try {
+              await signOut({ redirect: false });
+            } catch (e) {
+              console.error('signOut failed', e);
+            } finally {
+              window.location.href = "/";
+            }
+          }}
       >
         {button2Title}
       </button>
