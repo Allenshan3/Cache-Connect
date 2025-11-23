@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { signOut } from "next-auth/react";
 
 type HeaderProps = {
     button1Title: string;
@@ -14,13 +15,28 @@ export default function Header({button1Title, button1Link, button2Title, button2
     if (button1Link !== "") {
         firstButton = <Link href={button1Link} className="btn btn--outline">{button1Title}</Link>
     }
+
+    const secondButton =
+    button2Link === "/Sign_Out" ? (
+      <button
+        className="btn btn--outline"
+        onClick={() => signOut({ callbackUrl: "/" })}
+      >
+        {button2Title}
+      </button>
+    ) : (
+      <Link href={button2Link} className="btn btn--outline">
+        {button2Title}
+      </Link>
+    );
+
     return (
         <header className="nav z-50">
             <div className="container nav__bar"> 
                 <div className="brand"><Link href='/' className="brand__link">Cache &amp; Connect</Link></div>
                 <nav className="actions">
                 {firstButton}
-                <Link href={button2Link} className="btn btn--outline">{button2Title}</Link>
+                {secondButton}
                 </nav>
             </div>
         </header>
