@@ -12,7 +12,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 | Member Name      | GitHub Username      | Role          |
 |------------------|----------------------|---------------|
-|    Allen Shan    |                      | Project Leader  |
+|    Allen Shan    |       fs15593               | Project Leader  |
 |    Shafat Hasan  |                      | Project Manager   |
 |    Ryan Main     |                      | Communication Leader    |
 |    Derek Li      |                      | GitHub Captain |
