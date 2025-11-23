@@ -21,15 +21,29 @@ export default function ItemsList({ authenticated }:{ authenticated: boolean}) {
             .then(data => setItems(data));
     }, []);
 
-    function handleDelete(id: string) {
+    async function handleDelete(id: string) {
         if (!confirm("Are you sure you want to delete this event?")) return;
 
-        fetch(`/api/items/${id}`, { method: "DELETE",})
-            .then(res => {
-                if (!res.ok) throw new Error("Failed to delete");
-                setItems(prev => prev.filter(item => item._id !== id));
-            })
-            .catch(err => console.error(err));
+        try {
+            const res = await fetch(`/api/items/${encodeURIComponent(String(id))}`, { method: "DELETE", credentials: 'include' });
+            if (!res.ok) {
+                const err = await res.json().catch(() => ({}));
+                console.error('Delete failed', res.status, err);
+                alert(err?.message || 'Failed to delete event');
+                return;
+            }
+            setItems(prev => prev.filter(item => String(item._id) !== String(id)));
+        } catch (error) {
+            console.error(error);
+            alert('An error occurred deleting the event');
+        }
+
+        // fetch(`/api/items/${id}`, { method: "DELETE",})
+        //     .then(res => {
+        //         if (!res.ok) throw new Error("Failed to delete");
+        //         setItems(prev => prev.filter(item => item._id !== id));
+        //     })
+        //     .catch(err => console.error(err));
     }
 
     return (
@@ -47,20 +61,17 @@ export default function ItemsList({ authenticated }:{ authenticated: boolean}) {
 
                             <div className="user-row">
                                 <div className="user">{item.username} username: {currentUsername} </div>
+                                                                <button
+                                                                    className="button delete-btn"
+                                                                    onClick={() => handleDelete(String(item._id || item.id))}
+                                                                >
+                                                                    Delete
+                                                                </button>
+                                    </div>
+                                    </div>
+                                ))}
 
-                                {authenticated && item.username === currentUsername && (
-                                /* this button does not work */
-                                <button 
-                                className="button delete-btn"
-                                onClick={() => handleDelete(item._id)}
-                                >
-                                Delete
-                                </button>
-                                 )}
-                            </div>
-                        </div>
-                    ))}
-                </div>
+                                </div>
 
                 {authenticated && (
                     <Link href="/add-event" className="event-card">

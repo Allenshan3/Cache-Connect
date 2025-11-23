@@ -11,5 +11,7 @@ const userSchema = new Schema<IUser>({
   password: { type: String, required: true },
   email: { type: String, required: true, unique: true }
 });
-const User: Model<IUser> = mongoose.models.User || mongoose.model<IUser>("User", userSchema);
+// const User: Model<IUser> = mongoose.models.User || mongoose.model<IUser>("User", userSchema);
+const existingModel = (mongoose.models && (mongoose.models as any)["User"]) as Model<IUser> | undefined;
+const User: Model<IUser> = existingModel || mongoose.model<IUser>("User", userSchema);
 export default User;
