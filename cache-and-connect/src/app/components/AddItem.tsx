@@ -2,11 +2,14 @@
 
 import { useRouter } from "next/navigation";
 import { useState, ChangeEvent, FormEvent } from "react";
+import { useSession } from "next-auth/react";
 import { posts } from "../data/posts";
 import "./AddItem.css";
 
 export default function AddItem() {
   const router = useRouter();
+
+  const { data: session } = useSession();
 
   const [data, setData] = useState({
     id: "",
@@ -28,14 +31,14 @@ export default function AddItem() {
   const submit = async (e: FormEvent<HTMLFormElement>) => {
   e.preventDefault();
 
-  // Prepare the data to be sent
   const formData = {
     title: data.title,
     date: data.date,
     description: data.description,
     x: data.x,
     y: data.y,
-    username: "placeholder"
+    // username: "placeholder"
+    username: session?.user?.name || "anonymous"
   };
 
   try {
