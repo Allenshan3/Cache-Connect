@@ -13,9 +13,9 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 | Member Name      | GitHub Username      | Role          |
 |------------------|----------------------|---------------|
 |    Allen Shan    |       fs15593               | Project Leader  |
-|    Shafat Hasan  |                      | Project Manager   |
-|    Ryan Main     |                      | Communication Leader    |
-|    Derek Li      |                      | GitHub Captain |
+|    Ryan Main     |        R-MAIN4              | Communication Leader    |
+|    Derek Li      |        derek-lii              | GitHub Captain |
+|    Shafat Hasan  |     ShafatHasan                 | Project Manager   |
 
 ---
 
@@ -80,7 +80,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 - npm install react@rc react-dom@rc leaflet
 - npm install react-leaflet@next
 - npm install -D @types/leaflet
-- 
+  
 ## Run the development server
 
 ```
@@ -138,3 +138,6 @@ User Model
 
 ## Acknowledgements
 - We would like to extend our gratitude to Dr. Stephens for her experience and teaching this semester. The Web Dawgs website she created was particularly instrumental where it taught us a lot of foundational skills in developing this project and guiding us to our future careers. 
+
+## Narrative of Accomplishment & Challenges
+- We integrated Next.js, MongoDb, and React to develop this full stack website. The protected API routes, authentication, and authorization also protect users. Some of the challenges that we faced includes the dynamic navbar with the signin and signout button and updating the map to include geo cache pins. 
