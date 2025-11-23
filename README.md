@@ -8,7 +8,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 ---
 
-## Our Team - Group_Name_Here 
+## Our Team - Cache & Connect
 
 | Member Name      | GitHub Username      | Role          |
 |------------------|----------------------|---------------|
@@ -75,6 +75,12 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 ---
 
+## Run these commands in terminal
+- install mongodb mongoose
+- npm install react@rc react-dom@rc leaflet
+- npm install react-leaflet@next
+- npm install -D @types/leaflet
+- 
 ## Run the development server
 
 ```
@@ -131,11 +137,4 @@ User Model
 - Image section for each event
 
 ## Acknowledgements
-- kudos to ....
-
-## Run these commands in terminal
-- install mongodb mongoose
-- npm install react@rc react-dom@rc leaflet
-- npm install react-leaflet@next
-- npm install -D @types/leaflet
-
+- We would like to extend our gratitude to Dr. Stephens for her experience and teaching this semester. The Web Dawgs website she created was particularly instrumental where it taught us a lot of foundational skills in developing this project and guiding us to our future careers. 
