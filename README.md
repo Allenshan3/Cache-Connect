@@ -108,6 +108,7 @@ The project should now be running at:
 Item Model
 | Field      | Type   | Description     |
 | --------   | ------ | --------------- |
+| owner      | String | owner of event  |
 | title      | String | Title of event  |
 | date       | String | Date of event   |
 | description| String | Description     |
@@ -119,17 +120,19 @@ Item Model
 User Model
 | Field    | Type   | Description     |
 | -------- | ------ | --------------- |
-| username | String | User username   |
+| username | String | unique username |
 | email    | String | Unique email    |
 | password | String | Hashed password |
 
-## Client Routes
-| Route         | Description       |
-| ------------- | ----------------- |
-| `/`           | Homepage          |
-| `/Unauthenticated` | List events        |
-| `/Sign_In`    | User signin       |
-| `/Sign_Up`    | User signup       |
+## Client Routes (example)
+| Route             | Description       |
+| ----------------- | ----------------- |
+| `/`               | Homepage          |
+| `/Sign_Up`        | User Registration |
+| `/Sign_In`        | User Log in       |
+| `/edit-item`      | Edit item form    |
+| `/add-event`      | Add item form     |
+| `/Unauthenticated`| View Map Page     |
 
 ## Future Improvements
 - Create groups for users to join and chat
