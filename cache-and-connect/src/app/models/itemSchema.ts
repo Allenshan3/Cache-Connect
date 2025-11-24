@@ -9,7 +9,6 @@ export type ItemType = {
     description: string;
     x: string;
     y: string;
-    username: string
 };
 
 export type ItemDoc = mongoose.HydratedDocument<ItemType>;
@@ -22,7 +21,6 @@ const itemSchema = new Schema<ItemType>(
     description: {type: String, required: true},
     x: {type: String, required: true},
     y: {type: String, required: true},
-    username: {type: String, required: true}
   },
   { timestamps: true }
 );

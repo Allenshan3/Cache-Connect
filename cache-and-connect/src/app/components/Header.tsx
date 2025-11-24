@@ -1,7 +1,7 @@
-"use client";
-
+'use client';
 import Link from "next/link";
 import { signOut } from "next-auth/react";
+import { auth } from "../../../auth";
 
 type HeaderProps = {
     button1Title: string;
@@ -11,7 +11,8 @@ type HeaderProps = {
 }
 
 export default function Header({button1Title, button1Link, button2Title, button2Link} : HeaderProps) {
-    let firstButton = null;
+  
+  let firstButton = null;
     if (button1Link !== "") {
         firstButton = <Link href={button1Link} className="btn btn--outline">{button1Title}</Link>
     }
@@ -43,8 +44,9 @@ export default function Header({button1Title, button1Link, button2Title, button2
             <div className="container nav__bar"> 
                 <div className="brand"><Link href='/' className="brand__link">Cache &amp; Connect</Link></div>
                 <nav className="actions">
-                {firstButton}
-                {secondButton}
+                  
+                  {firstButton}
+                  {secondButton}
                 </nav>
             </div>
         </header>
