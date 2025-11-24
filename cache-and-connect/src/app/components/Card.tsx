@@ -1,11 +1,10 @@
 interface CardProps {
     children: React.ReactNode;
-    className?: string;
   }
   
-  const Card = ({ children, className = "" }: CardProps) => {
+  const Card = ({ children}: CardProps) => {
     return (
-      <div className={`border border-gray-300 shadow-sm rounded-lg p-4 bg-white ${className}`}>
+      <div className={`border border-gray-300 shadow-sm rounded-lg p-4 bg-white`}>
         {children}
       </div>
     );

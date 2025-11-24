@@ -36,6 +36,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 │       └── app - App Router pages & API routes
 │            └──   components → list components
 │            └──   models → Mongoose schemas / MongoDB models
+│            └──   data → data for geocaches
 │── design - mockups.md 
 │── images - mockup images, etc.
 └── status - WEEKLY_STATUS.md
@@ -82,6 +83,7 @@ The project should now be running at:
 Item
 | Field      | Type   | Description     |
 | --------   | ------ | --------------- |
+| owner      | String | owner of event  |
 | title      | String | Title of event  |
 | date       | String | Date of event   |
 | description| String | Description     |
@@ -90,17 +92,19 @@ Item
 User
 | Field    | Type   | Description     |
 | -------- | ------ | --------------- |
+| username | String | unique username |
 | email    | String | Unique email    |
 | password | String | Hashed password |
 
 ## Client Routes (example)
-| Route         | Description       |
-| ------------- | ----------------- |
-| `/`           | Homepage          |
-| `/login`      | User login        |
-| `/dashboard`  | User dashboard    |
-| `/items`      | List of items     |
-| `/items/[id]` | View details page |
+| Route             | Description       |
+| ----------------- | ----------------- |
+| `/`               | Homepage          |
+| `/Sign_Up`        | User Registration |
+| `/Sign_In`        | User Log in       |
+| `/edit-item`      | Edit item form    |
+| `/add-event`      | Add item form     |
+| `/Unauthenticated`| View Map Page     |
 
 ## Future Improvements
 - what would you like to do next?
