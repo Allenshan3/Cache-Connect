@@ -48,7 +48,7 @@ export default function Map() {
 
     return (
         <div className='flex flex-col h-[80vh] gap-6'>
-            <button className='geo_btn' onClick={handleClick}> GeoCaches {cachesOn ? 'off' : 'on'} </button>
+            <button className='geo_btn' onClick={handleClick}> GeoCaches {cachesOn ? 'on' : 'off'} </button>
                 <MapContainer className="map z-0" center={[33.960, -83.377]} zoom={14} scrollWheelZoom={true}>
                     <MapResize></MapResize>
                     <TileLayer

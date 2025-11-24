@@ -1,6 +1,8 @@
 'use client';
 import Link from "next/link";
 import { signOut } from "next-auth/react";
+import Username from "./Username";
+import { useSession } from "next-auth/react";
 import { auth } from "../../../auth";
 
 type HeaderProps = {
@@ -46,6 +48,7 @@ export default function Header({button1Title, button1Link, button2Title, button2
                 <nav className="actions">
                   
                   {firstButton}
+                  <Username></Username>
                   {secondButton}
                 </nav>
             </div>

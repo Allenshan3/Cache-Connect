@@ -23,7 +23,7 @@ export default function ItemsList({ authenticated }:{ authenticated: boolean}) {
             <div className="flex flex-col gap-8 mt-4">
                 <div className="event-list">
                     {items.map(item => (
-                        <Item key={item.id} setItems={setItems} item={item}></Item>
+                        <Item key={item._id} setItems={setItems} item={item}></Item>
                     ))}
                 </div>
 
