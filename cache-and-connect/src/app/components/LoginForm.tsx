@@ -19,8 +19,9 @@ const LoginForm = () => {
         const message = response.error.message || "An error occurred";
         setError(message);
       } else {
-        router.push("/Unauthenticated");
-        router.refresh();
+        /*router.replace("/Unauthenticated");
+        router.refresh(); */
+        window.location.href = "/Unauthenticated";
       }
     } catch (e: any) {
       console.error(e);

@@ -1,11 +1,15 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { auth } from "./auth";
+import { get } from "http";
+import { getToken } from "next-auth/jwt";
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const session = await auth();
-  const isAuthenticated = !!session?.user;
+  // const session = await auth();
+  // const isAuthenticated = !!session?.user;
+  const token = await getToken({ req: request});
+  const isAuthenticated = !!token;
 
   const publicPaths = new Set<string>([
     "/",

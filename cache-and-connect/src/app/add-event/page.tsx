@@ -8,8 +8,8 @@ export default function AddEventPage() {
       <Header
         button1Link=""
         button1Title=""
-        button2Link="/"
-        button2Title="Home"
+        button2Link="/Unauthenticated"
+        button2Title="Back"
       />
       <AddItem />
       <Footer />
