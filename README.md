@@ -8,22 +8,23 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 ---
 
-## Our Team - Group_Name_Here 
+## Our Team - Cache & Connect
 
 | Member Name      | GitHub Username      | Role          |
 |------------------|----------------------|---------------|
-|    Allen Shan    |                      | Project Leader  |
-|    Shafat Hasan  |                      | Project Manager   |
-|    Ryan Main     |                      | Communication Leader    |
-|    Derek Li      |                      | GitHub Captain |
+|    Allen Shan    |       fs15593               | Project Leader  |
+|    Ryan Main     |        R-MAIN4              | Communication Leader    |
+|    Derek Li      |        derek-lii              | GitHub Captain |
+|    Shafat Hasan  |     ShafatHasan                 | Project Manager   |
 
 ---
 
-## Project Features (Example)
+## Project Features
 
-- Authentication & Authorization** (login/sign-up, protected routes)  
+- Authentication & Authorization** (uses Next to manage user session and verify login)
+- Manage Accounts** (sign up / sign in)
 - Middleware or Route Protection** for authenticated users  
-- CRUD operations** using a database or API  
+- CRUD operations** integrates MongoDB and defines API endpoints to allow Create, Read, and Delete
 - Responsive UI** & dynamic navigation bar  
 
 ---
@@ -32,11 +33,28 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 ```
 │── cache-and-connect
+    └── config
+        └── mongodb.ts
+    └── public
+        └── images and icons
 │   └── src
 │       └── app - App Router pages & API routes
+│            └──   action -> authentication
+│            └──   add-event -> add event forms
+│            └──   api
+                    └──   items -> POST, GET, DELETE
+                    └──   signup for user account
 │            └──   components → list components
+│            └──   data → geo caches in Athens
 │            └──   models → Mongoose schemas / MongoDB models
-│            └──   data → data for geocaches
+│            └──   Sign_in → sign in to user account
+│            └──   Sign_up → sign up to user account
+│            └──   Unauthenticated → renders based on authentication status
+│       └── .env -> credential for MongoDB
+│       └── .env.local
+│       └── auth.config.ts
+│       └── auth.ts -> authentication system
+│       └── middleware.ts -> inspect and direct incoming requests
 │── design - mockups.md 
 │── images - mockup images, etc.
 └── status - WEEKLY_STATUS.md
@@ -52,11 +70,19 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 | Frontend          | React + Next.js (App Router)                 |
 | Backend           | Next.js API Routes / Node.js                 |
 | Database          | MongoDB + Mongoose                           |
-| Styling           | Tailwind CSS ?? / Custom CSS Modules ??      |
+| Styling           | Tailwind CSS                                 |
 | Authentication    | NextAuth.js                                  |
 
 ---
 
+## Run these commands in terminal
+```
+install mongodb mongoose
+npm install react@rc react-dom@rc leaflet
+npm install react-leaflet@next
+npm install -D @types/leaflet
+```
+  
 ## Run the development server
 
 ```
@@ -67,20 +93,19 @@ npm run dev
 The project should now be running at:
     http://localhost:3000
 
-## API Endpoints (Examples – update as you build)
+## API Endpoints
 
 | Method      | Endpoint             | Description            |
 | ----------- | -------------------- | ---------------------- |
 | GET         | /api/items           | Fetch all items        |
+| POST        | /api/user            | Create a new user      |
 | POST        | /api/items           | Create a new item      |
 | GET         | /api/items/[id]      | Get item by ID         |
 | PUT         | /api/items/[id]      | Update item by ID      |
-| DELETE      | /api/items/[id]      | Delete item by ID 
-| ...         | ...                  | ... 
-| ...         | ...                  | ...                    |
+| DELETE      | /api/items/[id]      | Delete item by ID      |
 
 ## Database Models
-Item
+Item Model
 | Field      | Type   | Description     |
 | --------   | ------ | --------------- |
 | owner      | String | owner of event  |
@@ -89,7 +114,10 @@ Item
 | description| String | Description     |
 | x          | String | x coordinate    |
 | y          | String | y coordinate    |
-User
+| username   | String | User username   |
+
+
+User Model
 | Field    | Type   | Description     |
 | -------- | ------ | --------------- |
 | username | String | unique username |
@@ -107,14 +135,14 @@ User
 | `/Unauthenticated`| View Map Page     |
 
 ## Future Improvements
-- what would you like to do next?
+- Create groups for users to join and chat
+- User verifies their email using a one time password
+- Search for events based on time and event name
+- User profile page
+- Image section for each event
 
 ## Acknowledgements
-- kudos to ....
+- We would like to extend our gratitude to Dr. Stephens, the TAs, and PLAs for their experience and teaching this semester. The Web Dawgs website she created was particularly instrumental where it taught us a lot of foundational skills in developing this project and guiding us to our future careers. 
 
-## Run these commands in terminal
-- install mongodb mongoose
-- npm install react@rc react-dom@rc leaflet
-- npm install react-leaflet@next
-- npm install -D @types/leaflet
-
+## Narrative of Accomplishment & Challenges
+- We integrated Next.js, MongoDb, and React to develop this full stack website. The protected API routes, authentication, and authorization also protect users. Some of the challenges that we faced includes the dynamic navbar with the signin and signout button and updating the map to include geo cache pins. 
