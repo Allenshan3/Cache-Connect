@@ -19,7 +19,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 
 ---
 
-## Project Features (Example)
+## Project Features
 
 - Authentication & Authorization** (uses Next to manage user session and verify login)
 - Manage Accounts** (sign up / sign in)
@@ -93,7 +93,7 @@ npm run dev
 The project should now be running at:
     http://localhost:3000
 
-## API Endpoints (Examples – update as you build)
+## API Endpoints
 
 | Method      | Endpoint             | Description            |
 | ----------- | -------------------- | ---------------------- |
@@ -123,7 +123,7 @@ User Model
 | email    | String | Unique email    |
 | password | String | Hashed password |
 
-## Client Routes (example)
+## Client Routes
 | Route         | Description       |
 | ------------- | ----------------- |
 | `/`           | Homepage          |
