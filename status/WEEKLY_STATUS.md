@@ -99,18 +99,37 @@ Worked on making the map update events such as pin placement and deletion
 ## Progress Summary - **Final Week:**  Monday, Nov 17 -  Sunday, Nov 23
 
 ** What we completed this week:**  
-- 
--  
+- Finished the whole website
+- Worked on the backend
+- Connected database
+- Fully Tested
 
 ** Issues / blockers encountered:**  
--  
--  
+- Issues with delete and insert button not refreshing page
+- Issues with the sign out button
 
 ** Video preparation plans:**  
--  
--  
+- The person whos database is connected to the project will demo it in the video
+- Go through all features thoroughly and display the functionality of the web page
+- Show all buttons and map features
+- Pre-demo checklist: env configured, dev server running, test account created
+- Scripted walkthrough:
+  1. Brief intro and goals of Cache & Connect
+  2. Show unauthenticated homepage listing events (`GET /api/items`)
+  3. Attempt `/add-event`
+  4. Sign up / sign in, then create a new event via form (map pin)
+  5. Edit the created event; then delete it and confirm refresh
+  6. Quick API view: demonstrate `POST/PUT/DELETE` requiring auth
+  7. Sign out; verify navbar updates and protected route blocks again
+  
 ** Presentation preparation plans:**  
--  
--  
+- Create slides for each functional component
+- Include an architecture diagram: React client → API routes → MongoDB
+- Add screenshots of `Sign In/Up`, Unauthenticated list, Add/Edit/Delete flows
+- Timing plan: 8–10 minutes total; each member 1–2 minutes speaking
+- Assign speakers: Overview, Tech stack/architecture, Features/demo, Challenges/Future
+- Rehearsal schedule: two practice runs; final dry run day before presentation
+- Q&A prep: common questions on authentication, middleware, and data model
+
 ---
 
