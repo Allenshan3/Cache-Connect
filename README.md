@@ -137,7 +137,7 @@ User Model
 - Image section for each event
 
 ## Acknowledgements
-- We would like to extend our gratitude to Dr. Stephens for her experience and teaching this semester. The Web Dawgs website she created was particularly instrumental where it taught us a lot of foundational skills in developing this project and guiding us to our future careers. 
+- We would like to extend our gratitude to Dr. Stephens, the TAs, and PLAs for their experience and teaching this semester. The Web Dawgs website she created was particularly instrumental where it taught us a lot of foundational skills in developing this project and guiding us to our future careers. 
 
 ## Narrative of Accomplishment & Challenges
 - We integrated Next.js, MongoDb, and React to develop this full stack website. The protected API routes, authentication, and authorization also protect users. Some of the challenges that we faced includes the dynamic navbar with the signin and signout button and updating the map to include geo cache pins. 
